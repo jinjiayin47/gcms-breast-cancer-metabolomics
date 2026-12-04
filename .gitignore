@@ -1,0 +1,15 @@
+# Raw data and spectral library (large, downloaded separately)
+data/raw/
+data/*.msp
+data/*.xlsx
+
+# Intermediate pipeline outputs
+output/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+
+# macOS
+.DS_Store
