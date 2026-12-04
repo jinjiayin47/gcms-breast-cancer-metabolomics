@@ -32,13 +32,13 @@ candidate biomarkers
 
 | Step | Notebook | Main output |
 |---|---|---|
-| 1 | [`01_denoise_baseline.ipynb`](notebooks/01_denoise_baseline.ipynb) | cleaned RT × m/z matrices |
-| 2 | [`02_peak_detection.ipynb`](notebooks/02_peak_detection.ipynb) | peak list per sample, `all_apex_spectra.pkl` |
-| 3 | [`03_peak_alignment.ipynb`](notebooks/03_peak_alignment.ipynb) | aligned feature matrix (48 % missing) |
-| 4 | [`04_missing_value_imputation.ipynb`](notebooks/04_missing_value_imputation.ipynb) | complete matrix |
-| 5 | [`05_normalisation_cube_root.ipynb`](notebooks/05_normalisation_cube_root.ipynb) | final 72 × 262 matrix, PCA check |
-| 6 | [`06_statistical_analysis.ipynb`](notebooks/06_statistical_analysis.ipynb) | significant and progressive features, figures |
-| 7 | [`07_metabolite_identification.ipynb`](notebooks/07_metabolite_identification.ipynb) | putative metabolite table |
+| 1 | [`01_denoise_baseline.ipynb`](01_denoise_baseline.ipynb) | cleaned RT × m/z matrices |
+| 2 | [`02_peak_detection.ipynb`](02_peak_detection.ipynb) | peak list per sample, `all_apex_spectra.pkl` |
+| 3 | [`03_peak_alignment.ipynb`](03_peak_alignment.ipynb) | aligned feature matrix (48 % missing) |
+| 4 | [`04_missing_value_imputation.ipynb`](04_missing_value_imputation.ipynb) | complete matrix |
+| 5 | [`05_normalisation_cube_root.ipynb`](05_normalisation_cube_root.ipynb) | final 72 × 262 matrix, PCA check |
+| 6 | [`06_statistical_analysis.ipynb`](06_statistical_analysis.ipynb) | significant and progressive features, figures |
+| 7 | [`07_metabolite_identification.ipynb`](07_metabolite_identification.ipynb) | putative metabolite table |
 
 ## Main results
 
@@ -69,11 +69,10 @@ Result tables are in [`results/`](results/).
 
 ```bash
 pip install -r requirements.txt
-cd notebooks
 jupyter notebook
 ```
 
-Put the data as described in [`data/README.md`](data/README.md), then run the notebooks in order (01 → 07). All paths are relative to `notebooks/`. Intermediate files are written to `output/`, which git ignores.
+Put the data as described in [`data/README.md`](data/README.md), then run the notebooks in order (01 → 07). All paths are relative to the repository root. Intermediate files are written to `output/`, which git ignores.
 
 ## Team
 
