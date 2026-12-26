@@ -55,8 +55,6 @@ candidate biomarkers
 |---|---|
 | ![Volcano](figures/06_volcano_plot.png) | ![HCA](figures/06_hca_heatmap.png) |
 
-![Top features: box plots and ROC curves](figures/06_boxplot_roc_top4.png)
-
 Result tables are in [`results/`](results/).
 
 ### Limitations
